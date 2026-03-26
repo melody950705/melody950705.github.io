@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>✨ 神秘運勢占卜 ✨</title>
+  <meta name="description" content="探索你的今日運勢！透過神秘的占卜水晶球，揭曉工作、愛情、學業、金錢等全方位運勢分析。" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="stars" id="stars"></div>
+
+  <!-- ===== 首頁區 ===== -->
+  <section id="home" class="section active">
+    <div class="container">
+      <h1 class="title">✨ 神秘運勢占卜 ✨</h1>
+      <p class="subtitle">探索命運的奧秘，揭開今日的星象密碼</p>
+      <div class="crystal-ball-wrapper">
+        <canvas id="crystalBall" width="220" height="220"></canvas>
+        <div class="glow"></div>
+      </div>
+      <p class="intro">
+        凝視水晶球，感受宇宙的能量流動……<br />
+        準備好了嗎？點擊下方按鈕，開啟你的占卜之旅 🔮
+      </p>
+      <button id="startBtn" class="btn btn-primary pulse">
+        🌟 開始占卜
+      </button>
+    </div>
+  </section>
+
+  <!-- ===== 占卜互動區 ===== -->
+  <section id="divination" class="section">
+    <div class="container">
+      <h2 class="section-title">選擇你的命運之數</h2>
+      <p class="hint">在心中默念你的問題，然後選擇一個數字 🔢</p>
+      <div class="number-grid" id="numberGrid">
+        <!-- JS 動態產生 -->
+      </div>
+      <button id="backBtn" class="btn btn-secondary">← 返回首頁</button>
+    </div>
+  </section>
+
+  <!-- ===== 結果區 ===== -->
+  <section id="result" class="section">
+    <div class="container">
+      <div class="result-card" id="resultCard">
+        <div class="result-header">
+          <span class="result-emoji" id="resultEmoji"></span>
+          <h2 class="result-type" id="resultType"></h2>
+          <div class="result-stars" id="resultStars"></div>
+        </div>
+        <div class="result-body">
+          <p class="result-desc" id="resultDesc"></p>
+          <div class="result-details">
+            <div class="detail-item">
+              <span class="detail-label">💼 工作</span>
+              <span class="detail-text" id="detailWork"></span>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label">📚 學業</span>
+              <span class="detail-text" id="detailStudy"></span>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label">❤️ 愛情</span>
+              <span class="detail-text" id="detailLove"></span>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label">💰 金錢</span>
+              <span class="detail-text" id="detailMoney"></span>
+            </div>
+          </div>
+          <div class="lucky-section">
+            <span class="lucky-label">🍀 幸運小物：</span>
+            <span class="lucky-text" id="luckyItem"></span>
+          </div>
+          <p class="result-quote" id="resultQuote"></p>
+        </div>
+      </div>
+      <div class="result-actions">
+        <button id="retryBtn" class="btn btn-primary">🔮 再占卜一次</button>
+        <button id="homeBtn" class="btn btn-secondary">🏠 回到首頁</button>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>✨ 僅供娛樂，命運掌握在自己手中 ✨</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
